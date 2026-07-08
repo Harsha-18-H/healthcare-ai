@@ -1,0 +1,15 @@
+[
+  {
+    "timestamp": "2026-05-11 11:55:41",
+    "event": "online_update",
+    "details": {
+      "disease": "common cold",
+      "symptoms": [
+        "nasal congestion",
+        "runny nose",
+        "cough",
+        "headache"
+      ]
+    }
+  }
+]

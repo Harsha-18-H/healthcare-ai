@@ -1,0 +1,16 @@
+symptoms,age,gender,bmi,smoker,alcohol_use,predicted,actual_disease,was_correct
+"['cough', 'fever', 'headache', 'chills', 'ache all over']",35,0,24.0,0,0,flu,flu,False
+"['sore throat', 'fever', 'vomiting', 'chills']",22,1,21.0,0,0,flu,strep throat,False
+"['anxiety', 'depression', 'insomnia', 'fatigue']",27,1,23.0,0,0,restless leg syndrome,depression,False
+"['nasal congestion', 'runny nose', 'cough', 'headache']",40,0,26.0,0,0,nasal polyp,common cold,False
+"['sharp chest pain', 'burning chest pain', 'shortness of breath', 'chest tightness', 'sweating', 'dizziness', 'chest pain']",55,0,29.0,0,0,heart attack,heart attack,True
+"['abdominal pain', 'nausea', 'diarrhea', 'vomiting']",30,1,20.0,0,0,stomach cancer,gastritis,False
+"['headache', 'dizziness', 'neck pain', 'blurred vision']",50,0,28.0,0,0,cerebral edema,migraine,False
+"['cough', 'chest pain', 'shortness of breath', 'fever']",60,0,32.0,1,0,pulmonary eosinophilia,pneumonia,False
+"['fever', 'cough', 'headache', 'chills', 'ache all over']",35,0,24.0,0,0,flu,flu,True
+"['anxiety', 'depression', 'insomnia', 'fatigue']",28,1,23.0,0,0,restless leg syndrome,anxiety disorder,False
+"['runny nose', 'nasal congestion', 'cough', 'headache']",40,0,26.0,0,0,nasal polyp,common cold,False
+"['abdominal pain', 'diarrhea', 'vomiting', 'nausea']",30,0,2.0,0,0,stomach cancer,gastritis,False
+"['fatigue', 'anxiety', 'insomnia', 'depression']",28,1,23.0,0,0,restless leg syndrome,anxiety disorder,False
+"['anxiety', 'depression', 'insomnia', 'fatigue']",28,1,23.0,0,0,restless leg syndrome,anxiety disorder,False
+"['nasal congestion', 'runny nose', 'cough', 'headache']",40,0,24.0,0,0,nasal polyp,common cold,False
